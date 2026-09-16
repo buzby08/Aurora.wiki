@@ -6,8 +6,8 @@ Aurora's mission is pure object oriented programming: zero primitives, with ever
 
 | Page | What you will learn |
 | --- | --- |
-| [Goals and object model](philosophy.md) | Why values, types, variables, and control flow use one object model. |
-| [Getting started](getting-started.md) | Build the interpreter and run your first `.aur` script. |
+| [Goals and object model](philosophy) | Why values, types, variables, and control flow use one object model. |
+| [Getting started](getting-started) | Build the interpreter and run your first `.aur` script. |
 | [Syntax and style](syntax.md) | Method calls, semicolons, blocks, literals, and naming. |
 | [Variables and constructors](objects.md) | The difference between `.create()`, `.new()`, and `.set()`. |
 | [Control flow](control-flow.md) | `Logic.if`, `.else`, `Loop.while`, and `Loop.for`. |
