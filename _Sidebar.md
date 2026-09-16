@@ -10,4 +10,4 @@
 | [Examples](examples.md) | Complete programs and links to the repository's examples. |
 | [Status and limitations](status.md) | Incomplete features, compatibility notes, and the project map. |
 
-[[Philosophy|philosophy.md]]
+[[Philosophy|philosophy]]
