@@ -7,6 +7,4 @@
 - [[Builtin reference|builtins]]
 - [[Terminal reference|terminal]]
 - [[Examples|examples]]
- -[[Status and limitations|statsus]]
-
-[[Philosophy|philosophy]]
+- [[Status and limitations|statsus]]
