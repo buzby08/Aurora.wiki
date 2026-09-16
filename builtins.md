@@ -1,8 +1,8 @@
 # Builtin types and methods
 
-[Documentation index](README.md)
+[Documentation index](README)
 
-All names below are installed in the global context. Signatures describe Aurora calls; `→` identifies the result type, and `...` means multiple positional arguments. Shared methods are inherited where applicable. Limitations are noted beside affected APIs and collected on the [status page](status.md).
+All names below are installed in the global context. Signatures describe Aurora calls; `→` identifies the result type, and `...` means multiple positional arguments. Shared methods are inherited where applicable. Limitations are noted beside affected APIs and collected on the [status page](status).
 
 ## Global objects
 
@@ -31,7 +31,7 @@ All names below are installed in the global context. Signatures describe Aurora 
 | `object.toString() → String` | Return a string representation. Also available on type objects. |
 | `object.equals(other) → Boolean` | Compare objects. Also available on type objects. |
 
-`SomeType` stands for a receiving type such as `String`. See [variables and constructors](objects.md) for creation rules and constructor availability.
+`SomeType` stands for a receiving type such as `String`. See [variables and constructors](objects) for creation rules and constructor availability.
 
 Equality requires matching runtime types. Basic value objects compare their underlying values; array equality is not element-by-element equality. Conceptually, integer `1` and float `1.0` belong to different types; decimal literals currently have the conversion bug described below.
 
@@ -171,4 +171,4 @@ Terminal.writeLine(Optional.empty().isEmpty)
 
 `Optional.new(null)` contains a Null object, so it is not empty. Use `Optional.empty()` for absence. The current constructor name is `new`, not the older `of` spelling.
 
-For execution methods see [control flow](control-flow.md). For input/output see [Terminal](terminal.md).
+For execution methods see [control flow](control-flow.md). For input/output see [Terminal](terminal).

@@ -1,6 +1,6 @@
 # Conditionals, blocks, and loops
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 Control flow follows Aurora's central design: methods receive objects and decide what to execute. `{ ... }` produces a `Block` object; its contents run when a control-flow method executes it.
 

@@ -1,6 +1,6 @@
 # Variables, objects, and constructors
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 ## `.create()` creates variables
 

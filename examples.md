@@ -1,6 +1,6 @@
 # Examples
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 Save each example in its own `.aur` file and run it with `dotnet run --project Aurora -- yourFile.aur` from the repository root.
 
@@ -50,7 +50,7 @@ Logic.if(message.contains("Aurora"); {
 })
 ```
 
-`String.find()` also returns an Optional when you need to test for a matching position. See the [Optional reference](builtins.md#optional) for the current limitations on extracting its value.
+`String.find()` also returns an Optional when you need to test for a matching position. See the [Optional reference](builtins#optional) for the current limitations on extracting its value.
 
 ## Ask for a name and age
 

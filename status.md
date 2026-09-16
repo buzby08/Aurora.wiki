@@ -1,6 +1,6 @@
 # Current status and limitations
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 Aurora is an evolving interpreter pursuing pure object oriented programming. This reference follows the active parser, evaluator, builtin registration, and `TestCode` examples. It does not promise that every runtime concept already has a complete public API.
 
@@ -61,4 +61,4 @@ Calls accepting multiple positional arguments currently evaluate supplied expres
 | [test.py](../test.py) | Script-based regression runner. |
 | [Aurora.sln](../Aurora.sln) | .NET solution. |
 
-The active entry point uses `Aurora.Evaluator/Evaluator.cs`; rework files, commented code, and design notes are not evidence that a public feature is available. Build the executable project as shown in [getting started](getting-started.md) to build the interpreter and its dependencies directly.
+The active entry point uses `Aurora.Evaluator/Evaluator.cs`; rework files, commented code, and design notes are not evidence that a public feature is available. Build the executable project as shown in [getting started](getting-started) to build the interpreter and its dependencies directly.

@@ -1,6 +1,6 @@
 # Syntax and style
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 ## Calls and attributes
 
@@ -61,7 +61,7 @@ Use methods for arithmetic and comparisons: `count.add(1)`, `count.lessThan(5)`,
 | `null` | `Null` |
 | `{ ... }` | `Block` |
 
-`Int` and `Float` are distinct intended types. A decimal point denotes a Float literal, but the current implementation incorrectly tags these literals as Boolean objects. Decimal calculations are affected; see [Float status](builtins.md#float-and-math).
+`Int` and `Float` are distinct intended types. A decimal point denotes a Float literal, but the current implementation incorrectly tags these literals as Boolean objects. Decimal calculations are affected; see [Float status](builtins#float-and-math).
 
 String escape decoding is not implemented. Do not assume that source text `\n` or `\t` becomes a newline or tab. `Terminal.writeLine` already ends with a newline by default.
 

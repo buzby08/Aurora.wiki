@@ -1,6 +1,6 @@
 # Terminal input and output
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 `Terminal` is a static utility type. Call its methods directly on the type object.
 
@@ -49,7 +49,7 @@ Terminal.writeLine("Next year:"; age.add(1))
 
 `Terminal.readFloat(message=""; min=null; max=null)`
 
-The input routine reads decimal numbers with inclusive Float bounds, but the method currently declares an `Int` return type while returning a `Float`. Valid input therefore encounters a return-type error. This API is not ready for use; decimal literals are also affected by a separate Float conversion bug. See [Float status](builtins.md#float-and-math).
+The input routine reads decimal numbers with inclusive Float bounds, but the method currently declares an `Int` return type while returning a `Float`. Valid input therefore encounters a return-type error. This API is not ready for use; decimal literals are also affected by a separate Float conversion bug. See [Float status](builtins#float-and-math).
 
 Numeric input and formatting can depend on the host locale.
 
