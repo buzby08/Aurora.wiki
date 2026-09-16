@@ -7,4 +7,4 @@
 - [[Builtin reference|builtins]]
 - [[Terminal reference|terminal]]
 - [[Examples|examples]]
-- [[Status and limitations|statsus]]
+- [[Status and limitations|status]]
