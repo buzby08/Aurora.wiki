@@ -1,6 +1,6 @@
 # Getting started
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 ## Requirements
 
@@ -67,4 +67,4 @@ Without `--strict`, debug also enables verbose logging, and verbose enables warn
 dotnet run --project Aurora -- hello.aur --verbose --warn
 ```
 
-See [examples](examples.md) for more programs. Use [status and limitations](status.md) if an older example or command differs from the current interpreter.
+See [examples](examples) for more programs. Use [status and limitations](status) if an older example or command differs from the current interpreter.
