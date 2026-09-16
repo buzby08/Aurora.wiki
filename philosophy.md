@@ -1,12 +1,12 @@
 # Goals and object model
 
-[Documentation index](README.md)
+[Documentation index](README)
 
 Aurora's main mission is **pure object oriented programming**. There are zero language-level primitives. Everything is an object or a method, including the operations that create variables and control execution.
 
 ## Values are objects
 
-`"Liam"`, `42`, `3.5`, `true`, and `null` are literal spellings for objects. Their types are `String`, `Int`, `Float`, `Boolean`, and `Null`. Literal syntax gives you a convenient way to write an object directly. The current interpreter has a [Float conversion bug](builtins.md#float-and-math); the types above describe the language model.
+`"Liam"`, `42`, `3.5`, `true`, and `null` are literal spellings for objects. Their types are `String`, `Int`, `Float`, `Boolean`, and `Null`. Literal syntax gives you a convenient way to write an object directly. The current interpreter has a [Float conversion bug](builtins#float-and-math); the types above describe the language model.
 
 Objects expose behaviour through methods and information through attributes:
 
@@ -49,4 +49,4 @@ A block written with `{ ... }` is a `Block` object containing code. `Logic` and 
 
 Aurora favours descriptive method names such as `multiplyBy`, `lessThan`, and `valueOrDefault`. Semicolons separate arguments, and dots connect an object to its behaviour. The aim is a consistent language in which the same object-and-method approach applies throughout a program.
 
-The implementation is still growing toward this mission. User-defined types and methods are not yet available as a complete public language feature. See [current status](status.md) for the distinction between the design and what runs today.
+The implementation is still growing toward this mission. User-defined types and methods are not yet available as a complete public language feature. See [current status](status) for the distinction between the design and what runs today.
